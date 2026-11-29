@@ -1,91 +1,94 @@
-# CyberLab
+# 🛡️ CyberLab
 
-A personal cybersecurity learning repository where I document my notes, practice labs, scripts, and projects while learning ethical hacking and cybersecurity.
+### Cybersecurity Learning & Hands-On Security Portfolio
 
----
+CyberLab is my personal cybersecurity learning repository,
+focused on practical security labs, technical documentation,
+security tools and hands-on investigations.
+
+## 🎯 Objectives
+
+- Develop practical cybersecurity skills.
+- Strengthen Linux and networking fundamentals.
+- Explore ethical hacking and penetration testing.
+- Develop SOC analysis and incident response skills.
+- Build Python-based security tools.
+- Document practical investigations and findings.
 
 ## 📂 Repository Structure
 
-```
-CyberLab/
-├── Linux/
-├── Networking/
-├── Python/
-├── Reports/
-├── Tools/
-└── WebSecurity/
-```
+| Directory | Description |
+|---|---|
+| [Linux](./Linux) | Linux commands and practical exercises |
+| [Networking](./Networking) | Networking fundamentals and analysis |
+| [Python](./Python) | Python programming and security scripts |
+| [WebSecurity](./WebSecurity) | Web application security |
+| [Tools](./Tools) | Cybersecurity tools and techniques |
+| [Reports](./Reports/Practice) | Practical reports and documentation |
 
----
+## 🛠️ Tools & Technologies
 
-## 📚 Learning Modules
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 🐧 Linux
-- Linux Commands
-- File Management
-- Permissions
-- grep
-- find
-- Pipes
+## 🔬 Practical Learning Areas
 
-### 🌐 Networking
-- IP Addressing
-- TCP/IP
-- UDP
-- Ports
-- DNS
-- Routing
+- Linux command-line operations
+- Network reconnaissance and scanning
+- DNS enumeration
+- Vulnerability assessment
+- SQL injection testing
+- Cross-site scripting (XSS)
+- Web application security
+- Windows Event Log analysis
 
-### 🐍 Python
-- Python Basics
-- Automation Scripts
-- Security Tools
+## 📚 Learning Platforms
 
-### 🌍 Web Security
+- TryHackMe
+- pwn.college
 - DVWA
-- OWASP Top 10
-- Burp Suite
-- Web Application Testing
+- OWASP WebGoat
 
-### 🛠️ Security Tools
-- Nmap
-- Hydra
-- Gobuster
-- Burp Suite
-- LinPEAS
+## 🚧 Upcoming Labs & Projects
 
----
+- [ ] TryHackMe practical lab documentation
+- [ ] Windows Event Log investigation
+- [ ] SOC alert investigation
+- [ ] Python log analyzer
+- [ ] Phishing email analysis
+- [ ] File integrity monitoring
+- [ ] Wazuh SIEM home lab
+- [ ] Network traffic analysis
+- [ ] Digital forensics
+- [ ] Threat intelligence
 
-## 🎯 Goals
+## ⚠️ Ethical Disclaimer
 
-- Learn Linux for Cybersecurity
-- Master Networking Fundamentals
-- Learn Python for Automation
-- Practice Web Security
-- Build Security Projects
-- Complete TryHackMe Labs
-- Improve Penetration Testing Skills
+This repository is intended for educational purposes
+and authorized cybersecurity research only.
 
----
+All security testing must be performed in controlled
+lab environments or on systems with explicit permission.
 
-## 📈 Current Progress
+## 👩‍💻 Author
 
-- ✅ Linux Fundamentals
-- ✅ Git & GitHub
-- 🔄 Networking (In Progress)
-- ⏳ Python
-- ⏳ Web Security
-- ⏳ Penetration Testing
+**Raheema C**
 
----
+Final-year B.Tech CSE (Cyber Security)
 
-## 💻 Environment
+Aspiring SOC Analyst & Cybersecurity Professional
 
-- Operating System: Kali Linux
-- Version Control: Git & GitHub
-- IDE: VS Code
-- Shell: Zsh
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raheema-c-629754298)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/craheema06)
 
 ---
 
-> This repository is continuously updated as I learn new cybersecurity concepts and complete hands-on labs.
+*Learn. Practice. Document. Improve.*
